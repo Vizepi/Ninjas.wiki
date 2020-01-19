@@ -7,7 +7,7 @@ Project Ninjas is a platformer arcade video game. The player takes the control o
 5. User interface
 
 _Notes:_
-- _Values in bolt should be modifiable from editor_
+- _Values in_ **bolt** _should be modifiable from editor_
 - _When character runs at a speed of 100% he can cross the map in 12 seconds_
 - _A size of 10 represent the height of the character's_
 - _Range I is the width of the character_
