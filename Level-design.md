@@ -1,10 +1,10 @@
 # Directives
 ## Circulation
-The player can cross the map horizontaly in **12** seconds.  
-The vertical circulation must be fluid, with a minimum of 1 option of vertical displacement every 4 seconds and a minimum of 2 vertical access between each platforms.  
-Levels should be as asymmetrical as possible to avoid déjà-vu in different areas of the level.  
-Level is divided in multiple indoor and outdoor areas to vary circulation and situations.  
-Player should be able to go from one high point to another at least one-screen far horizontaly without the need to go back to the floor.
+-The player can cross the map horizontaly in **12** seconds.
+-The vertical circulation must be fluid, with a minimum of 1 option of vertical displacement every 4 seconds and a minimum of 2 vertical access between each platforms.
+-Levels should be as asymmetrical as possible to avoid déjà-vu in different areas of the level.
+-Level is divided in multiple indoor and outdoor areas to vary circulation and situations.
+-Player should be able to go from one high point to another at least one-screen far horizontaly without the need to go back to the floor.
 ## Areas
 The level design should tend to create different areas of intent:
 - _Peaceful areas_ around player spawn points. No hard light sources, few enemie spawns and lot of access.
