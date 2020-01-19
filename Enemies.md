@@ -17,7 +17,7 @@
 
 _All values from the table should be modified_
 - <div align="justify">The maximum number of enemies on the level at 0 seconds of gameplay is <b>10</b>. The maximum number of enemies on the level at <b>3 minutes</b> of gameplay is <b>50</b>. In between, the maximum number of enemies is <b>lineary</b> lerped.</div>
-- <div align="justify">The _President_ has a special treatment: They appears after <b>60 seconds</b> of gameplay and is not limited by the maximum number of enemies in the level. There cannot be more than 1 president in the level at the same time. After being killed, the president respawn after <b>30 seconds</b>. The spawn points for the president are differents from the ones for the other enemies and are placed in dangerous areas.</div>
+- <div align="justify">The <i>President</i> has a special treatment: They appears after <b>60 seconds</b> of gameplay and is not limited by the maximum number of enemies in the level. There cannot be more than 1 president in the level at the same time. After being killed, the president respawn after <b>30 seconds</b>. The spawn points for the president are differents from the ones for the other enemies and are placed in dangerous areas.</div>
 
 ## Pattern / Detection
 <p align="justify">Once an enemy is spawned, they follows a given pattern until the player or the lure enters in their sight. The lure attract the enemies while the player is gradually detected. When player enters the enemy's sight, the enemy freezes and starts to fill a detection gauge. The gauge continues to fill while the player is in sight. If the player leaves the sight of the enemy, the detection gauge of the enemy empties at the same speed as it fills. If the gauge reaches 0, the enemy returns to their patrol pattern.</p>
