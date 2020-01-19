@@ -35,4 +35,4 @@ The level contains secret passage like vent that teleport them instantly to an o
 - Every score points earned by the player is multiplied by a coefficient that increases by the combo done by the player.
 - Each enemy killed adds **1** to the coefficient.
 - Each collected relic adds **3** the the coefficent.
-- Every time the coefficient is modified, it resets the coefficient timer to **5** seconds. The timer decreases with time and when it reached 0, the coefficient is reset to 1.
+- Every time the coefficient is modified, it resets the coefficient timer to **5** seconds. The timer decreases with time and when it reaches 0, the coefficient is reset to 1.
