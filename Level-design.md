@@ -30,7 +30,7 @@ Player can move verticaly thanks to the following options:
 - Platforms accessible with a double jump or a wall jump.
 - Ladders.
 
-<div align="justify">The level contains secret passage like vent that teleport them instantly to an other defined point. Secret passage are always two points linked together and entering one always teleport to the second and vice versa.</divp>
+<div align="justify">The level contains secret passage like vent that teleport them instantly to an other defined point. Secret passage are always two points linked together and entering one always teleport to the second and vice versa.</div>
 
 ## Score
 - <div align="justify">Relics appears in dangerous and inaccessible areas at a regular rate. They spawn randomly at a common rate. Every <b>25-40 seconds</b> a relic appears in a spawn point and the player is informed. The relic disappears after <b>20 seconds</b>. If player is at range I from the relic, it is collected and player earn <b>1000</b> score points.</div>
