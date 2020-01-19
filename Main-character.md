@@ -33,15 +33,21 @@ Every action cooldowns starts after the end of the effect of the action.
 - R key: Enter secret passage if there is one at range I. Player disappear through secret passage and appears at the other side **1 second* later.
 ## Jutsus
 Jutsus are associated with colors
-### Stop time - Purple - **20 seconds** cooldown
+### Stop time - Purple
+**20 seconds** cooldown  
 Stops the time for **0.5 seconds**. During this time, the enemies stops moving, thinking and spawning. The player is not affected and can move and act freely. The actions that affect the enemies are delayed to the end of the stop time.
-### Ghost - Blue - **10 seconds** cooldown
+### Ghost - Blue
+**10 seconds** cooldown  
 Instantly hides the palyer, who disappears from the sight of enemies. Player cannot be detected during the time of the effect. The effect last **3 seconds** or when the player does an other action.
-### Lure - Green - **10 seconds** cooldown
+### Lure - Green
+**10 seconds** cooldown  
 The player throws a smoke bomb at a range of III and a speed of **200%**. All the enemies that are not chasing the player runs as close as possible to the position of the lure at chasing speed. The enemies go back to their patrol pattern from their new position.
-### Dash - Yellow - **3 seconds** cooldown
+### Dash - Yellow
+**3 seconds** cooldown  
 Instantly teleports the player at range II in facing direction, without colliding into enemies and projectiles. Collides against walls.
-### Riposte - Orange - **5 seconds** cooldown
+### Riposte - Orange
+**5 seconds** cooldown  
 The player becomes invulnerable for **0.5 seconds**. During this time, every attack that touches the them is sent back to the attacker. The attacker is killed and player earns twice the number of score points.
-### Shuriken - Red - **5 seconds*
+### Shuriken - Red
+**5 seconds** cooldown  
 Player throws a shuriken at a **400%** speed and at range III in their facing direction. The shuriken stops on the first wall or enemy touched. The enemy is killed if the shuriken touches their back.
