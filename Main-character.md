@@ -32,7 +32,7 @@ The player always has the following abilities:
 - Z key: Jutsu 1, selected at the beginning of the game.
 - E key: Jutsu 2, selected at the beginning of the game.
 - S key: Hide in **0.1 seconds** the player if there is a hideout at range I and they are not detected.
-- R key: Enter secret passage if there is one at range I. Player disappear through secret passage and appears at the other side **1 second* later.
+- R key: Enter secret passage if there is one at range I. Player disappear through secret passage and appears at the other side **1 second** later.
 # Jutsus
 Jutsus are associated with colors
 ## Stop time - Purple
