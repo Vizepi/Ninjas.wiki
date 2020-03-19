@@ -1,7 +1,7 @@
 # Gameplay
 ## Spawning
 - The enemies spawns on a random point choosed from spawn points placed in the level.
-- <div align="justify">The spawn time is proportional to the elapsed time. There is <b>5 seconds</b> between each spawn at 0 seconds of gameplay. There is <b>2 seconds</b> between each spawn at <b>3 minutes</b> of gameplay. In between, the time between spawns is <b>lineary</b> lerped.</div>
+- <div align="justify">The spawn time is proportional to the elapsed time. There is <b>5 seconds</b> between each spawn at 0 seconds of gameplay. There is <b>2 seconds</b> between each spawn at <b>3 minutes</b> of gameplay. In between, the time between spawns is <b>linearly</b> lerped.</div>
 - The chosen spawn point is between <b>1</b> to <b>2</b> times the range III from the player.
 - The enemy that spawn is chosen in function of the elapsed time from the game start:
 
