@@ -51,7 +51,7 @@ _All values from the table should be modified_
 <p align="justify">Patrols along the platform on wich they starts to patrol (after spawning or stop chasing). Stops for <b>1 second</b> when they reach the end of the platform, then starts to walk in the opposite direction. They attack the player with a gun and need to touch the player two times to kill them.</p>
 
 ### Katana
-<p align="justify">Follows the same pattern as the Henchman except that they randomly change their direction every <b>3 to 7 seconds</b>. When they are close to a thin platform, they can choose to fall/jump through the platform with <b>50%<b> of chance and no more than once every <b>5 seconds</b>. They obviously attack the player with a katana.</p>
+<p align="justify">Follows the same pattern as the Henchman except that they randomly change their direction every <b>3 to 7 seconds</b>. When they are close to a thin platform, they can choose to fall/jump through the platform with <b>50%</b> of chance and no more than once every <b>5 seconds</b>. They obviously attack the player with a katana.</p>
 
 ### Tracker
 <p align="justify">Guess the position of the player for <b>0.5 seconds</b> every <b>5 seconds</b> and go in this direction. The tracker detects the player even if the player is hidden. THey attack the player with a spear.</p>
