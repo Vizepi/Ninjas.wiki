@@ -54,7 +54,7 @@ _All values from the table should be modified_
 <p align="justify">Follows the same pattern as the Henchman except that they randomly change their direction every <b>3 to 7 seconds</b>. When they are close to a thin platform, they can choose to fall/jump through the platform with <b>50%</b> of chance and no more than once every <b>5 seconds</b>. They obviously attack the player with a katana.</p>
 
 ### Tracker
-<p align="justify">Guess the position of the player for <b>0.5 seconds</b> every <b>5 seconds</b> and go in this direction. The tracker detects the player even if the player is hidden. THey attack the player with a spear.</p>
+<p align="justify">Guess the position of the player for <b>0.5 seconds</b> every <b>5 seconds</b> and go in this direction. The tracker detects the player even if they are hidden. THey attack the player with a spear.</p>
 
 ### President
 <p align="justify">The president is very hard to catch. They do not attack the player but run in the opposite direction at their chasing speed.</p>
