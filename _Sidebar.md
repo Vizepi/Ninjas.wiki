@@ -4,4 +4,5 @@
 3. [Main character](Main-character)
 4. [Enemies](Enemies)
 5. [User interface](User-interface)
+
 [Technical documentation](Technical-Documentation)
