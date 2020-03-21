@@ -6,3 +6,4 @@
 5. [User interface](User-interface)
 
 [Technical documentation](Technical-Documentation)
+- [NavGraph](NavGraph)
