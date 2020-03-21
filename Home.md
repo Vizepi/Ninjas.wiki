@@ -14,3 +14,5 @@ _Notes:_
 - _Range I is the width of the character_
 - _Range II is 3 times the range I_
 - _Range III is half of the screen width_
+
+[Technical documentation](Technical-Documentation)
