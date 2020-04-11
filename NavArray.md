@@ -19,7 +19,7 @@ Each non-null entry in the NavArray contains a square array of cells. Each cell 
 - <b>Does the cell have ceiling</b>, mening that an agent can jump
 - <b>Does the cell have a left wall</b>
 - <b>Does the cell have a right wall</b>
-- <b>Does the cell conatins a ladder</b>
+- <b>Does the cell contains a ladder</b>
 - <b>Does the cell contains a hideout</b> meaning that the player can be hidden here
 - <b>Is the ground thin</b>, only relevant if cell has ground
 - <b>Is the ceiling thin</b>, only relevant if cell has ceiling
