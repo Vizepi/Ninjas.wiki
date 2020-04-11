@@ -30,7 +30,7 @@ The NavArray is read from a file when the level is loaded. The file should be ge
 In the following structure the lengths of types are:
 | Type name | Size    | Notes    |
 |-----------|---------|----------|
-| byte      | 1 byte  |          |
+| byte      | 1 byte  | unsigned |
 | char      | 1 byte  |          |
 | short     | 2 bytes |          |
 | int       | 4 bytes |          |
@@ -40,10 +40,10 @@ In the following structure the lengths of types are:
 struct NavArrayFile {
     short     version;        // Version of the NavArray
     byte      cellSquareSize; // Size of the square of block, 10 means 10x10 cells
-    byte      broadphaseXMin; // Minimal x position of the broadphase, in cellSquareSize
-    byte      broadphaseYMin; // Minimal y position of the broadphase, in cellSquareSize
-    byte      broadphaseXMax; // Maximal x position of the broadphase, in cellSquareSize
-    byte      broadphaseYMax; // Maximal y position of the broadphase, in cellSquareSize
+    short     broadphaseXMin; // Minimal x position of the broadphase, in cellSquareSize
+    short     broadphaseYMin; // Minimal y position of the broadphase, in cellSquareSize
+    short     broadphaseXMax; // Maximal x position of the broadphase, in cellSquareSize
+    short     broadphaseYMax; // Maximal y position of the broadphase, in cellSquareSize
     byte *    blockBits;      // Bitfield of used blocks.
     short **  blocks;         // Content of each blocks
 };
