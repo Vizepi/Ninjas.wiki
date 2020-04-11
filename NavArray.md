@@ -36,7 +36,7 @@ In the following structure the lengths of types are:
 | int       | 4 bytes |          |
 | float     | 4 bytes | IEEE-754 |
 
-```C++
+```csharp
 struct NavArrayFile {
     short     version;        // Version of the NavArray
     byte      cellSquareSize; // Size of the square of block, 10 means 10x10 cells
